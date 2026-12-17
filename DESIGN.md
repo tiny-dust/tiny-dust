@@ -1,6 +1,8 @@
 # tiny-dust · 主页设计
 
-GitHub 直接展示根目录 README.md。维护项目与介绍时编辑 `profile/readme.mjs`，再从仓库根运行 `node profile/readme.mjs`。项目行与联系链接共用 `profile/blocks.mjs`。发布结果为静态 Markdown 和仓库内的 PNG，无需部署或运行时脚本。
+GitHub 直接展示根目录 README.md。维护正文时编辑 `profile/readme.mjs`，再从仓库根运行 `node profile/readme.mjs`。封面由 `profile/blocks.mjs` 的 `cover()` 生成，默认播放仓库内的动画 PNG，偏好减少动态时使用同尺寸原图。
+
+按作者要求保留湖景设计，恢复改版前的原文、打字图、访问徽章、邮箱和统计图。下方定稿中的项目列表仅作为旧组件回归样例。当前主页另测封面播放与静态回退、原文一致性、打字图和两个邮箱的焦点顺序。外部图片的可用性需要在 GitHub 上复核。
 
 <!-- design-atlas:v1 -->
 - 受众与任务：来访的前端开发者和潜在协作者，需要快速识别作者、判断项目用途并打开源码或邮件链接。
